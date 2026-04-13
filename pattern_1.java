@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class pattern_1 {
     public static void main(String[] args){
-        // using i + j = c for digonal "/" line
+        // using i + j = c for digonal "\" line
         Scanner sc = new Scanner(System.in);
         System.out.print("enter a number: ");
         int n = sc.nextInt();
